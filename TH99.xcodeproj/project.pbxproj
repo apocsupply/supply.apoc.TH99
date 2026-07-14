@@ -1,0 +1,582 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		830000010000000000000001 /* TH99App.swift in Sources */ = {isa = PBXBuildFile; fileRef = 830000020000000000000001 /* TH99App.swift */; };
+		830000010000000000000002 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 830000020000000000000002 /* ContentView.swift */; };
+		830000010000000000000003 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 830000020000000000000003 /* Assets.xcassets */; };
+		830000010000000000000004 /* ButtonState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 830000020000000000000004 /* ButtonState.swift */; };
+		830000010000000000000005 /* ButtonConfig.swift in Sources */ = {isa = PBXBuildFile; fileRef = 830000020000000000000005 /* ButtonConfig.swift */; };
+		830000010000000000000006 /* TH99Button.swift in Sources */ = {isa = PBXBuildFile; fileRef = 830000020000000000000006 /* TH99Button.swift */; };
+		830000010000000000000007 /* WorkoutModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 830000020000000000000007 /* WorkoutModels.swift */; };
+		830000010000000000000008 /* WorkoutManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 830000020000000000000008 /* WorkoutManager.swift */; };
+		830000010000000000000009 /* WorkoutScreenView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 830000020000000000000009 /* WorkoutScreenView.swift */; };
+		830000010000000000000010 /* DataScreenView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 830000020000000000000010 /* DataScreenView.swift */; };
+		830000010000000000000011 /* AudioManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 830000020000000000000011 /* AudioManager.swift */; };
+		830000010000000000000012 /* HapticManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 830000020000000000000012 /* HapticManager.swift */; };
+		830000010000000000000101 /* button1time.caf in Resources */ = {isa = PBXBuildFile; fileRef = 830000020000000000000101 /* button1time.caf */; };
+		830000010000000000000102 /* button2time.caf in Resources */ = {isa = PBXBuildFile; fileRef = 830000020000000000000102 /* button2time.caf */; };
+		830000010000000000000103 /* button3time.caf in Resources */ = {isa = PBXBuildFile; fileRef = 830000020000000000000103 /* button3time.caf */; };
+		830000010000000000000104 /* button4time.caf in Resources */ = {isa = PBXBuildFile; fileRef = 830000020000000000000104 /* button4time.caf */; };
+		830000010000000000000105 /* button5time.caf in Resources */ = {isa = PBXBuildFile; fileRef = 830000020000000000000105 /* button5time.caf */; };
+		830000010000000000000106 /* button6time.caf in Resources */ = {isa = PBXBuildFile; fileRef = 830000020000000000000106 /* button6time.caf */; };
+		830000010000000000000107 /* button7time.caf in Resources */ = {isa = PBXBuildFile; fileRef = 830000020000000000000107 /* button7time.caf */; };
+		830000010000000000000108 /* button8time.caf in Resources */ = {isa = PBXBuildFile; fileRef = 830000020000000000000108 /* button8time.caf */; };
+		830000010000000000000109 /* button9time.caf in Resources */ = {isa = PBXBuildFile; fileRef = 830000020000000000000109 /* button9time.caf */; };
+		830000010000000000000110 /* button10time.caf in Resources */ = {isa = PBXBuildFile; fileRef = 830000020000000000000110 /* button10time.caf */; };
+		830000010000000000000111 /* button11time.caf in Resources */ = {isa = PBXBuildFile; fileRef = 830000020000000000000111 /* button11time.caf */; };
+		830000010000000000000112 /* button12time.caf in Resources */ = {isa = PBXBuildFile; fileRef = 830000020000000000000112 /* button12time.caf */; };
+		830000010000000000000113 /* button13time.caf in Resources */ = {isa = PBXBuildFile; fileRef = 830000020000000000000113 /* button13time.caf */; };
+		830000010000000000000114 /* timer90.caf in Resources */ = {isa = PBXBuildFile; fileRef = 830000020000000000000114 /* timer90.caf */; };
+		830000010000000000000115 /* timer120.caf in Resources */ = {isa = PBXBuildFile; fileRef = 830000020000000000000115 /* timer120.caf */; };
+		830000010000000000000116 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 830000020000000000000116 /* PrivacyInfo.xcprivacy */; };
+		840000010000000000000001 /* WorkoutModelsTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 840000020000000000000001 /* WorkoutModelsTests.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		840000030000000000000001 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 8300000A0000000000000001 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 830000060000000000000001;
+			remoteInfo = TH99;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		830000020000000000000001 /* TH99App.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TH99App.swift; sourceTree = "<group>"; };
+		830000020000000000000002 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		830000020000000000000003 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		830000020000000000000004 /* ButtonState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ButtonState.swift; sourceTree = "<group>"; };
+		830000020000000000000005 /* ButtonConfig.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ButtonConfig.swift; sourceTree = "<group>"; };
+		830000020000000000000006 /* TH99Button.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TH99Button.swift; sourceTree = "<group>"; };
+		830000020000000000000007 /* WorkoutModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorkoutModels.swift; sourceTree = "<group>"; };
+		830000020000000000000008 /* WorkoutManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorkoutManager.swift; sourceTree = "<group>"; };
+		830000020000000000000009 /* WorkoutScreenView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorkoutScreenView.swift; sourceTree = "<group>"; };
+		830000020000000000000010 /* DataScreenView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DataScreenView.swift; sourceTree = "<group>"; };
+		830000020000000000000011 /* AudioManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioManager.swift; sourceTree = "<group>"; };
+		830000020000000000000012 /* HapticManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HapticManager.swift; sourceTree = "<group>"; };
+		830000020000000000000101 /* button1time.caf */ = {isa = PBXFileReference; lastKnownFileType = file; path = button1time.caf; sourceTree = "<group>"; };
+		830000020000000000000102 /* button2time.caf */ = {isa = PBXFileReference; lastKnownFileType = file; path = button2time.caf; sourceTree = "<group>"; };
+		830000020000000000000103 /* button3time.caf */ = {isa = PBXFileReference; lastKnownFileType = file; path = button3time.caf; sourceTree = "<group>"; };
+		830000020000000000000104 /* button4time.caf */ = {isa = PBXFileReference; lastKnownFileType = file; path = button4time.caf; sourceTree = "<group>"; };
+		830000020000000000000105 /* button5time.caf */ = {isa = PBXFileReference; lastKnownFileType = file; path = button5time.caf; sourceTree = "<group>"; };
+		830000020000000000000106 /* button6time.caf */ = {isa = PBXFileReference; lastKnownFileType = file; path = button6time.caf; sourceTree = "<group>"; };
+		830000020000000000000107 /* button7time.caf */ = {isa = PBXFileReference; lastKnownFileType = file; path = button7time.caf; sourceTree = "<group>"; };
+		830000020000000000000108 /* button8time.caf */ = {isa = PBXFileReference; lastKnownFileType = file; path = button8time.caf; sourceTree = "<group>"; };
+		830000020000000000000109 /* button9time.caf */ = {isa = PBXFileReference; lastKnownFileType = file; path = button9time.caf; sourceTree = "<group>"; };
+		830000020000000000000110 /* button10time.caf */ = {isa = PBXFileReference; lastKnownFileType = file; path = button10time.caf; sourceTree = "<group>"; };
+		830000020000000000000111 /* button11time.caf */ = {isa = PBXFileReference; lastKnownFileType = file; path = button11time.caf; sourceTree = "<group>"; };
+		830000020000000000000112 /* button12time.caf */ = {isa = PBXFileReference; lastKnownFileType = file; path = button12time.caf; sourceTree = "<group>"; };
+		830000020000000000000113 /* button13time.caf */ = {isa = PBXFileReference; lastKnownFileType = file; path = button13time.caf; sourceTree = "<group>"; };
+		830000020000000000000114 /* timer90.caf */ = {isa = PBXFileReference; lastKnownFileType = file; path = timer90.caf; sourceTree = "<group>"; };
+		830000020000000000000115 /* timer120.caf */ = {isa = PBXFileReference; lastKnownFileType = file; path = timer120.caf; sourceTree = "<group>"; };
+		830000020000000000000116 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; lastKnownFileType = text.xml; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		830000020000000000000117 /* TH99.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = TH99.entitlements; sourceTree = "<group>"; };
+		830000030000000000000001 /* TH99.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = TH99.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		840000020000000000000001 /* WorkoutModelsTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorkoutModelsTests.swift; sourceTree = "<group>"; };
+		840000020000000000000002 /* TH99Tests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = TH99Tests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		830000040000000000000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		840000040000000000000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		830000050000000000000001 = {
+			isa = PBXGroup;
+			children = (
+				830000050000000000000002 /* TH99 */,
+				840000050000000000000001 /* TH99Tests */,
+				830000050000000000000003 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		830000050000000000000002 /* TH99 */ = {
+			isa = PBXGroup;
+			children = (
+				830000020000000000000001 /* TH99App.swift */,
+				830000020000000000000002 /* ContentView.swift */,
+				830000020000000000000004 /* ButtonState.swift */,
+				830000020000000000000005 /* ButtonConfig.swift */,
+				830000020000000000000006 /* TH99Button.swift */,
+				830000020000000000000007 /* WorkoutModels.swift */,
+				830000020000000000000008 /* WorkoutManager.swift */,
+				830000020000000000000009 /* WorkoutScreenView.swift */,
+				830000020000000000000010 /* DataScreenView.swift */,
+				830000020000000000000011 /* AudioManager.swift */,
+				830000020000000000000012 /* HapticManager.swift */,
+				830000020000000000000116 /* PrivacyInfo.xcprivacy */,
+				830000020000000000000117 /* TH99.entitlements */,
+				830000050000000000000004 /* Audio */,
+				830000020000000000000003 /* Assets.xcassets */,
+			);
+			path = TH99;
+			sourceTree = "<group>";
+		};
+		830000050000000000000003 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				830000030000000000000001 /* TH99.app */,
+				840000020000000000000002 /* TH99Tests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		830000050000000000000004 /* Audio */ = {
+			isa = PBXGroup;
+			children = (
+				830000020000000000000101 /* button1time.caf */,
+				830000020000000000000102 /* button2time.caf */,
+				830000020000000000000103 /* button3time.caf */,
+				830000020000000000000104 /* button4time.caf */,
+				830000020000000000000105 /* button5time.caf */,
+				830000020000000000000106 /* button6time.caf */,
+				830000020000000000000107 /* button7time.caf */,
+				830000020000000000000108 /* button8time.caf */,
+				830000020000000000000109 /* button9time.caf */,
+				830000020000000000000110 /* button10time.caf */,
+				830000020000000000000111 /* button11time.caf */,
+				830000020000000000000112 /* button12time.caf */,
+				830000020000000000000113 /* button13time.caf */,
+				830000020000000000000114 /* timer90.caf */,
+				830000020000000000000115 /* timer120.caf */,
+			);
+			path = Audio;
+			sourceTree = "<group>";
+		};
+		840000050000000000000001 /* TH99Tests */ = {
+			isa = PBXGroup;
+			children = (
+				840000020000000000000001 /* WorkoutModelsTests.swift */,
+			);
+			path = TH99Tests;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		830000060000000000000001 /* TH99 */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 830000070000000000000001 /* Build configuration list for PBXNativeTarget "TH99" */;
+			buildPhases = (
+				830000080000000000000001 /* Sources */,
+				830000040000000000000001 /* Frameworks */,
+				830000090000000000000001 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = TH99;
+			productName = TH99;
+			productReference = 830000030000000000000001 /* TH99.app */;
+			productType = "com.apple.product-type.application";
+		};
+		840000060000000000000001 /* TH99Tests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 840000070000000000000001 /* Build configuration list for PBXNativeTarget "TH99Tests" */;
+			buildPhases = (
+				840000080000000000000001 /* Sources */,
+				840000040000000000000001 /* Frameworks */,
+				840000090000000000000001 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				8400000A0000000000000001 /* PBXTargetDependency */,
+			);
+			name = TH99Tests;
+			productName = TH99Tests;
+			productReference = 840000020000000000000002 /* TH99Tests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		8300000A0000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 2620;
+				TargetAttributes = {
+					830000060000000000000001 = {
+						CreatedOnToolsVersion = 15.0;
+					};
+					840000060000000000000001 = {
+						CreatedOnToolsVersion = 15.0;
+						TestTargetID = 830000060000000000000001;
+					};
+				};
+			};
+			buildConfigurationList = 8300000B0000000000000001 /* Build configuration list for PBXProject "TH99" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 830000050000000000000001;
+			productRefGroup = 830000050000000000000003 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				830000060000000000000001 /* TH99 */,
+				840000060000000000000001 /* TH99Tests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		830000090000000000000001 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				830000010000000000000003 /* Assets.xcassets in Resources */,
+				830000010000000000000101 /* button1time.caf in Resources */,
+				830000010000000000000102 /* button2time.caf in Resources */,
+				830000010000000000000103 /* button3time.caf in Resources */,
+				830000010000000000000104 /* button4time.caf in Resources */,
+				830000010000000000000105 /* button5time.caf in Resources */,
+				830000010000000000000106 /* button6time.caf in Resources */,
+				830000010000000000000107 /* button7time.caf in Resources */,
+				830000010000000000000108 /* button8time.caf in Resources */,
+				830000010000000000000109 /* button9time.caf in Resources */,
+				830000010000000000000110 /* button10time.caf in Resources */,
+				830000010000000000000111 /* button11time.caf in Resources */,
+				830000010000000000000112 /* button12time.caf in Resources */,
+				830000010000000000000113 /* button13time.caf in Resources */,
+				830000010000000000000114 /* timer90.caf in Resources */,
+				830000010000000000000115 /* timer120.caf in Resources */,
+				830000010000000000000116 /* PrivacyInfo.xcprivacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		840000090000000000000001 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		830000080000000000000001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				830000010000000000000002 /* ContentView.swift in Sources */,
+				830000010000000000000001 /* TH99App.swift in Sources */,
+				830000010000000000000004 /* ButtonState.swift in Sources */,
+				830000010000000000000005 /* ButtonConfig.swift in Sources */,
+				830000010000000000000006 /* TH99Button.swift in Sources */,
+				830000010000000000000007 /* WorkoutModels.swift in Sources */,
+				830000010000000000000008 /* WorkoutManager.swift in Sources */,
+				830000010000000000000009 /* WorkoutScreenView.swift in Sources */,
+				830000010000000000000010 /* DataScreenView.swift in Sources */,
+				830000010000000000000011 /* AudioManager.swift in Sources */,
+				830000010000000000000012 /* HapticManager.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		840000080000000000000001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				840000010000000000000001 /* WorkoutModelsTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		8400000A0000000000000001 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 830000060000000000000001 /* TH99 */;
+			targetProxy = 840000030000000000000001 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		8300000C0000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = 6LKSU4ZVP9;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		8300000C0000000000000002 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = 6LKSU4ZVP9;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		8300000D0000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = TH99/TH99.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "";
+				DEVELOPMENT_TEAM = 6LKSU4ZVP9;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = TH99;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UIStatusBarHidden = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = supply.apoc.TH99;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		8300000D0000000000000002 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = TH99/TH99.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "";
+				DEVELOPMENT_TEAM = 6LKSU4ZVP9;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = TH99;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UIStatusBarHidden = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = supply.apoc.TH99;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		8400000B0000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 6LKSU4ZVP9;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = supply.apoc.TH99Tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/TH99.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/TH99";
+			};
+			name = Debug;
+		};
+		8400000B0000000000000002 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 6LKSU4ZVP9;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = supply.apoc.TH99Tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/TH99.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/TH99";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		830000070000000000000001 /* Build configuration list for PBXNativeTarget "TH99" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8300000D0000000000000001 /* Debug */,
+				8300000D0000000000000002 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		8300000B0000000000000001 /* Build configuration list for PBXProject "TH99" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8300000C0000000000000001 /* Debug */,
+				8300000C0000000000000002 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		840000070000000000000001 /* Build configuration list for PBXNativeTarget "TH99Tests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8400000B0000000000000001 /* Debug */,
+				8400000B0000000000000002 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 8300000A0000000000000001 /* Project object */;
+}
